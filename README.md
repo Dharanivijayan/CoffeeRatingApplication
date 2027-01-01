@@ -52,4 +52,4 @@ Install Flask:
 
 ## Screenshot
 
-![Coffee Rating Application](screenshot.png)
+![Coffee Rating Application](Screenshot%20.png)
